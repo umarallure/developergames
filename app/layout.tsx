@@ -37,7 +37,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-sans antialiased`}>
+      {/* suppressHydrationWarning: dev-only instrumentation (overlay/replay) can add attributes to <body> in dev —
+          this prevents spurious hydration-mismatch console errors while keeping SSR output stable. */}
+      <body suppressHydrationWarning className={`font-sans antialiased`}>
         {children}
         <Analytics />
       </body>

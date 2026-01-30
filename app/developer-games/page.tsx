@@ -98,32 +98,18 @@ export default function DeveloperGamesPage() {
 
       {/* Main Content */}
       <div className="relative z-10 min-h-screen flex items-center justify-center py-4 px-4 sm:py-12 sm:px-6 lg:px-8">
-        <div className="dev-games-container max-w-sm sm:max-w-md w-full space-y-6 sm:space-y-8">
+          <div className="dev-games-container max-w-lg sm:max-w-2xl w-full space-y-6 sm:space-y-8">
           {/* Logo */}
-          <div className="flex justify-center mb-8">
-            <div className="flex items-center gap-3">
-              <svg className="w-12 h-12 sm:w-16 sm:h-16" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M12 18C13.1046 18 14 17.1046 14 16C14 14.8954 13.1046 14 12 14C10.8954 14 10 14.8954 10 16C10 17.1046 10.8954 18 12 18Z"
-                  fill="url(#dev-gradient)"
-                />
-                <path
-                  d="M7.05 13.05C8.36 11.74 10.14 11 12 11C13.86 11 15.64 11.74 16.95 13.05L15.54 14.46C14.59 13.51 13.36 13 12 13C10.64 13 9.41 13.51 8.46 14.46L7.05 13.05Z"
-                  fill="url(#dev-gradient)"
-                />
-                <path
-                  d="M3.51 9.51C5.78 7.24 8.79 6 12 6C15.21 6 18.22 7.24 20.49 9.51L19.08 10.92C17.17 9.01 14.68 8 12 8C9.32 8 6.83 9.01 4.92 10.92L3.51 9.51Z"
-                  fill="url(#dev-gradient)"
-                />
-                <defs>
-                  <linearGradient id="dev-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#11b0bd" />
-                    <stop offset="50%" stopColor="#117e87" />
-                    <stop offset="100%" stopColor="#11b0bd" />
-                  </linearGradient>
-                </defs>
-              </svg>
-              <h1 className="text-3xl sm:text-4xl font-bold" style={{ color: "#117e87" }}>DEVELOPER GAMES</h1>
+          <div className="flex flex-col items-center mb-6 gap-3">
+            <img
+              src="/unlimited-insurance-logo.svg"
+              alt="Unlimited Insurance — Project as Developer"
+              className="w-24 h-24 sm:w-32 sm:h-32 object-contain"
+            />
+
+            <div className="text-center">
+              <h1 className="text-3xl sm:text-4xl font-bold" style={{ color: "#117e87" }}>PROJECT AS DEVELOPER</h1>
+              <p className="text-sm font-medium mt-1" style={{ color: "#11b0bd" }}>by Unlimited Insurance</p>
             </div>
           </div>
 
@@ -138,39 +124,33 @@ export default function DeveloperGamesPage() {
             </p>
           </div>
 
-          {/* Join Button */}
+          {/* Apply CTA */}
+          <p className="text-center text-sm text-gray-600 max-w-prose mx-auto">Connect with companies worldwide — submit your CV, complete a short technical task, and get considered for international placement.</p>
+
           <a
-            href="#"
-            className="dev-button w-full py-4 px-6 text-lg font-bold rounded-lg transition-all duration-300 flex items-center justify-center gap-2"
+            href="/apply"
+            className="dev-button w-full py-4 px-6 text-lg font-bold rounded-lg transition-all duration-300 flex items-center justify-center gap-3"
           >
-            <span className="text-2xl">⚡</span>
-            <span>START GAMING</span>
+            <span className="text-2xl">📨</span>
+            <span>SUBMIT CV & APPLY</span>
           </a>
+
+          <p className="text-center text-xs text-gray-400 mt-2">(No account required — you'll be guided through a CV upload + challenge)</p>
 
           {/* Features */}
           <div className="space-y-3">
             <div className="dev-feature">
-              <span className="text-lg">🎮</span>
-              <span>Interactive Code Challenges</span>
+              <span className="text-lg">�</span>
+              <span>Global developer network — connect with employers</span>
             </div>
             <div className="dev-feature">
-              <span className="text-lg">🏆</span>
-              <span>Real-time Leaderboards</span>
+              <span className="text-lg">🧩</span>
+              <span>Hiring tasks: submit CV + solve a real-world challenge</span>
             </div>
             <div className="dev-feature">
-              <span className="text-lg">🚀</span>
-              <span>Master New Technologies</span>
+              <span className="text-lg">✈️</span>
+              <span>Placement opportunities at international companies</span>
             </div>
-          </div>
-
-          {/* Login Link */}
-          <div className="text-center">
-            <p style={{ color: "#117e87" }} className="text-sm">
-              Already have an account?{" "}
-              <a href="/login" className="font-medium transition-colors" style={{ color: "#11b0bd" }}>
-                Log in
-              </a>
-            </p>
           </div>
         </div>
       </div>
@@ -179,6 +159,8 @@ export default function DeveloperGamesPage() {
       <style>{`
         .dev-games-container {
           background: rgba(255, 255, 255, 0.95);
+          max-width: 920px;
+          width: 100%;
           border: 2px solid;
           border-color: #11b0bd;
           border-radius: 15px;

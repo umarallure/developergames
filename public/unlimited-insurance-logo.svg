@@ -1,0 +1,26 @@
+<!-- Placeholder Unlimited Insurance logo (drop-in SVG). Replace with the official PNG if you have it in /public -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="Unlimited Insurance logo">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#11b0bd" />
+      <stop offset="1" stop-color="#117e87" />
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-opacity="0.12" flood-color="#0f9ba8"/>
+    </filter>
+  </defs>
+
+  <!-- Shield mark -->
+  <g transform="translate(40,20)" filter="url(#s)">
+    <path d="M80 8l56 24v48c0 44-56 80-56 80s-56-36-56-80V32L80 8z" fill="url(#g1)" stroke="#0b8f92" stroke-width="3"/>
+    <g transform="translate(58,46) scale(0.9)" fill="#fff">
+      <path d="M14 6.5c-.7 0-1.2.5-1.2 1.2v5.6c0 .7.5 1.2 1.2 1.2h.6v2.6c0 .3.3.6.6.6h1.6c.3 0 .6-.3.6-.6v-2.6h.6c.7 0 1.2-.5 1.2-1.2V7.7c0-.7-.5-1.2-1.2-1.2h-3.4z"/>
+    </g>
+  </g>
+
+  <!-- Text -->
+  <g transform="translate(180,110)">
+    <text x="0" y="-8" font-family="Inter, Roboto, Arial" font-weight="800" font-size="36" fill="url(#g1)">UNLIMITED</text>
+    <text x="0" y="30" font-family="Inter, Roboto, Arial" font-weight="600" font-size="28" fill="#11b0bd">INSURANCE</text>
+  </g>
+</svg>
