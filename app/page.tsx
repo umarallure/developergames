@@ -86,7 +86,7 @@ const MatrixRain = () => {
     <canvas
       id="matrix-canvas"
       className="fixed top-0 left-0 w-full h-full pointer-events-none z-0"
-      style={{ background: "#ffffff" }}
+      style={{ background: "transparent" }}
     />
   )
 }
@@ -115,7 +115,7 @@ export default function DeveloperGamesPage() {
   }
 
   return (
-    <div className="min-h-screen relative overflow-hidden" style={{ backgroundColor: "#ffffff" }}>
+    <div className="min-h-screen relative overflow-hidden">
       <MatrixRain />
 
       {/* Main Content */}
@@ -214,11 +214,11 @@ export default function DeveloperGamesPage() {
           <div className="space-y-3">
             <div className="dev-feature">
               <span className="text-lg">🎮</span>
-              <span>Interactive Code Challenges</span>
+              <span className="flex-1 text-center">Interactive Code Challenges</span>
             </div>
             <div className="dev-feature">
               <span className="text-lg">🏆</span>
-              <span>Real-time Leaderboards</span>
+              <span className="flex-1 text-center">Real-time Leaderboards</span>
             </div>
           </div>
 
@@ -227,165 +227,51 @@ export default function DeveloperGamesPage() {
         </div>
       </div>
 
-      {/* Styles */}
+      {/* Styles (cleaned) */}
       <style>{`
         .dev-games-container {
           background: rgba(255, 255, 255, 0.95);
-          border: 2px solid;
-          border-color: #11b0bd;
+          border: 2px solid #11b0bd;
           border-radius: 15px;
-          padding: 1.25rem; /* tightened to remove excess white space */
-
-          /* apply form */
-          --form-bg: rgba(255,255,255,0.9);
-        }
-
-        .logo-wrapper { /* ensure logo sits close to top of card */
-          margin-top: 0.25rem;
-          margin-bottom: 0.5rem;
-        }
-
-        .apply-form .file-input {
-          background: var(--form-bg);
-          border-radius: 8px;
-          padding: 0.35rem 0.5rem;
-          border: 1px solid rgba(17,176,189,0.12);
-        }
-
-        .apply-form input[type="text"],
-        .apply-form input[type="email"],
-        .apply-form textarea {
-          background: var(--form-bg);
-        }
-
-        .challenge-box {
-          background: rgba(255,255,255,0.85);
-          border: 1px solid rgba(17,176,189,0.12);
-        }
-
-        .dev-subtitle {
-          border: 2px solid;
-          border-color: #117e87;
-          background: rgba(17, 176, 189, 0.08);
-          padding: 1rem; /* slightly reduced */
-          border-radius: 8px;
-          margin: 0.6rem 0; /* tightened */
-        }
-
-        @media (min-width: 640px) {
-          .dev-games-container {
-            padding: 2rem; /* restore more breathing room on larger screens */
-          }
-        }
-          box-shadow: 
-            0 0 30px rgba(17, 176, 189, 0.4),
-            0 0 60px rgba(17, 126, 135, 0.2),
-            inset 0 0 30px rgba(17, 176, 189, 0.1);
-          backdrop-filter: blur(15px);
-          -webkit-backdrop-filter: blur(15px);
-          position: relative;
-          overflow: hidden;
-        }
-
-        @media (min-width: 640px) {
-          .dev-games-container {
-            padding: 3rem;
-          }
-        }
-
-        .dev-games-container::before {
-          content: '';
-          position: absolute;
-          top: 0;
-          left: 0;
-          right: 0;
-          bottom: 0;
-          background: linear-gradient(45deg, transparent 30%, rgba(17, 176, 189, 0.1) 50%, transparent 70%);
-          pointer-events: none;
-        }
-
-        .dev-subtitle {
-          border: 2px solid;
-          border-color: #117e87;
-          background: rgba(17, 176, 189, 0.1);
-          padding: 1.5rem;
-          border-radius: 8px;
-          margin: 1rem 0;
-        }
-
-        .dev-button {
-          background: linear-gradient(135deg, #11b0bd, #117e87);
-          border: 2px solid #117e87;
-          color: #ffffff;
-          font-weight: 900;
-          text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-          box-shadow: 
-            0 0 20px rgba(17, 176, 189, 0.6),
-            0 0 40px rgba(17, 126, 135, 0.4),
-            inset 0 0 20px rgba(255, 255, 255, 0.2);
-          position: relative;
-          overflow: hidden;
-        }
-
-        .dev-button::before {
-          content: '';
-          position: absolute;
-          top: 0;
-          left: -100%;
+          padding: 1.25rem;
+          max-width: 920px;
           width: 100%;
-          height: 100%;
-          background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-          transition: left 0.5s;
+          box-shadow: 0 0 30px rgba(17,176,189,0.35), inset 0 0 20px rgba(255,255,255,0.45);
+          backdrop-filter: blur(12px);
+          -webkit-backdrop-filter: blur(12px);
+          position: relative;
+          overflow: hidden;
         }
 
-        .dev-button:hover::before {
-          left: 100%;
-        }
+        /* tighten spacing around logo */
+        .logo-wrapper { margin-top: 0.25rem; margin-bottom: 0.5rem; }
 
-        .dev-button:hover {
-          transform: translateY(-2px);
-          box-shadow: 
-            0 5px 30px rgba(17, 176, 189, 0.8),
-            0 5px 50px rgba(17, 126, 135, 0.6),
-            inset 0 0 25px rgba(255, 255, 255, 0.3);
-        }
-
-        .dev-feature {
-          display: flex;
-          align-items: center;
-          gap: 1rem;
+        .dev-subtitle {
+          border: 2px solid #117e87;
+          background: rgba(17,176,189,0.08);
           padding: 1rem;
           border-radius: 8px;
-          background: rgba(17, 176, 189, 0.08);
-          border: 1px solid rgba(17, 176, 189, 0.3);
-          color: #117e87;
-          font-weight: 500;
-          transition: all 0.3s ease;
+          margin: 0.6rem 0;
         }
 
-        .dev-feature:hover {
-          background: rgba(17, 176, 189, 0.15);
-          border-color: #11b0bd;
-          transform: translateX(4px);
+        .dev-button { box-shadow: 0 0 20px rgba(17,176,189,0.6), 0 0 40px rgba(17,126,135,0.35), inset 0 0 20px rgba(255,255,255,0.2); }
+
+        .apply-form .file-input { background: rgba(255,255,255,0.9); border-radius: 8px; padding: 0.35rem 0.5rem; border: 1px solid rgba(17,176,189,0.12); }
+        .apply-form input[type="text"], .apply-form input[type="email"], .apply-form textarea { background: rgba(255,255,255,0.9); }
+        .challenge-box { background: rgba(255,255,255,0.85); border: 1px solid rgba(17,176,189,0.12); }
+
+        .dev-feature { display:flex; align-items:center; gap:1rem; padding:1rem; border-radius:8px; background: rgba(17,176,189,0.06); border:1px solid rgba(17,176,189,0.22); }
+        .dev-feature:hover { transform: translateX(4px); border-color: #11b0bd; background: rgba(17,176,189,0.12); }
+
+        /* responsive adjustments */
+        @media (min-width: 640px) {
+          .dev-games-container { padding: 2rem; }
         }
 
-        /* Scrollbar */
-        ::-webkit-scrollbar {
-          width: 8px;
-        }
-
-        ::-webkit-scrollbar-track {
-          background: #ffffff;
-        }
-
-        ::-webkit-scrollbar-thumb {
-          background: linear-gradient(135deg, #11b0bd, #117e87);
-          border-radius: 4px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-          background: linear-gradient(135deg, #0f9ba8, #0f6f78);
-        }
+        /* scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(135deg,#11b0bd,#117e87); border-radius:4px; }
       `}</style>
     </div>
   )
