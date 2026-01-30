@@ -101,15 +101,8 @@ export default function DeveloperGamesPage() {
           <div className="dev-games-container max-w-lg sm:max-w-2xl w-full space-y-6 sm:space-y-8">
           {/* Logo */}
           <div className="flex flex-col items-center mb-6 gap-3">
-            <img
-              src="/unlimited-insurance-logo.svg"
-              alt="Unlimited Insurance — Project as Developer"
-              className="w-24 h-24 sm:w-32 sm:h-32 object-contain"
-            />
-
             <div className="text-center">
-              <h1 className="text-3xl sm:text-4xl font-bold" style={{ color: "#117e87" }}>PROJECT AS DEVELOPER</h1>
-              <p className="text-sm font-medium mt-1" style={{ color: "#11b0bd" }}>by Unlimited Insurance</p>
+              <h1 className="text-3xl sm:text-4xl font-bold" style={{ color: "#117e87" }}>THE DEVELOPER GAMES</h1>
             </div>
           </div>
 
@@ -125,7 +118,7 @@ export default function DeveloperGamesPage() {
           </div>
 
           {/* Apply CTA */}
-          <p className="text-center text-sm text-gray-600 max-w-prose mx-auto">Connect with companies worldwide — submit your CV, complete a short technical task, and get considered for international placement.</p>
+          <p className="text-center text-sm text-gray-600 max-w-prose mx-auto">Premier carrier opportunities in: <strong>USA - UK - AUS</strong> — submit your CV, complete a short technical task, and get considered for placement.</p>
 
           <a
             href="/apply"
@@ -149,7 +142,7 @@ export default function DeveloperGamesPage() {
             </div>
             <div className="dev-feature">
               <span className="text-lg">✈️</span>
-              <span>Placement opportunities at international companies</span>
+              <span>Placement opportunities with premier carriers (USA · UK · AUS)</span>
             </div>
           </div>
         </div>

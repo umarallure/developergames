@@ -121,27 +121,11 @@ export default function DeveloperGamesPage() {
       {/* Main Content */}
       <div className="relative z-10 min-h-screen flex items-start justify-center pt-8 pb-6 px-4 sm:pt-12 sm:pb-8 sm:px-6 lg:px-8">
         <div className="dev-games-container max-w-sm sm:max-w-md w-full space-y-6 sm:space-y-8">
-          {/* Logo */}
-          <div className="logo-wrapper w-full flex justify-center -mt-10 sm:-mt-6 mb-2 sm:mb-4">
-            <picture className="block">
-              {/* prefer raster (PNG) if present, fall back to SVG */}
-              <source srcSet="/unlimited-insurance-logo.png" type="image/png" />
-              <img
-                src="/unlimited-insurance-logo.svg"
-                alt="Unlimited Insurance logo"
-                className="w-24 h-24 sm:w-36 sm:h-36 object-contain"
-              />
-            </picture>
-          </div>
-
           {/* Welcome Message */}
-          <div className="dev-subtitle">
-            <p className="font-mono text-xs sm:text-sm mb-2 flex items-center justify-center gap-2" style={{ color: "#11b0bd" }}>
-              <span style={{ color: "#117e87" }}>&gt;</span>
-              <span>ACCEPT THE CHALLENGE — GET A CHANCE TO BE HIRED INTERNATIONALLY</span>
-            </p>
-            <p className="font-mono text-xl sm:text-2xl font-bold text-center" style={{ color: "#117e87" }}>
-              GET HIRED AT AN INTERNATIONAL COMPANY
+          <div className="dev-subtitle text-center">
+            <h1 className="text-3xl sm:text-4xl font-extrabold" style={{ color: "#117e87" }}>THE DEVELOPER GAMES</h1>
+            <p className="mt-3 text-sm sm:text-base text-[#031113]">
+              Take the Challenge and get Premier Carrier Opportunities in — <span className="font-semibold">USA · UK · AUS</span>
             </p>
           </div>
 
@@ -213,11 +197,11 @@ export default function DeveloperGamesPage() {
           {/* Features */}
           <div className="space-y-3">
             <div className="dev-feature">
-              <span className="text-lg">🎮</span>
+              
               <span className="flex-1 text-center">Interactive Code Challenges</span>
             </div>
             <div className="dev-feature">
-              <span className="text-lg">🏆</span>
+              
               <span className="flex-1 text-center">Real-time Leaderboards</span>
             </div>
           </div>
@@ -242,9 +226,6 @@ export default function DeveloperGamesPage() {
           position: relative;
           overflow: hidden;
         }
-
-        /* tighten spacing around logo */
-        .logo-wrapper { margin-top: 0.25rem; margin-bottom: 0.5rem; }
 
         .dev-subtitle {
           border: 2px solid #117e87;
